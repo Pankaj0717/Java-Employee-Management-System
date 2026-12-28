@@ -1,0 +1,20 @@
+# Java build products
+target/
+bin/
+*.class
+compile_output.txt
+
+# IDE and workspace metadata
+.metadata/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Local configuration and generated reports
+.env
+.env.*
+*.log
+reports/
